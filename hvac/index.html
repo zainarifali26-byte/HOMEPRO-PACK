@@ -1,0 +1,603 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Kestrel Heating &amp; Air · AC repair &amp; replacement in Phoenix (concept)</title>
+    <meta name="description" content="Concept website for a Phoenix HVAC company: AC replacement estimator with yearly running costs, an AC trouble checker, maintenance plans and a 3-step free estimate form." />
+    <meta name="theme-color" content="#0b1626" />
+    <link rel="canonical" href="https://homepro-pack.vercel.app/hvac/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Kestrel Heating &amp; Air · AC repair &amp; replacement in Phoenix (concept)" />
+    <meta property="og:description" content="Concept website for a Phoenix HVAC company: AC replacement estimator with yearly running costs, an AC trouble checker, maintenance plans and a 3-step free estimate form." />
+    <meta property="og:url" content="https://homepro-pack.vercel.app/hvac/" />
+    <meta property="og:image" content="https://homepro-pack.vercel.app/img/hvac/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/flag.js"></script>
+  </head>
+  <body class="t-hvac" data-niche="hvac">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+      <div class="wrap header__in">
+        <a class="brand" href="#top">
+          <span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></span>
+          <span>Kestrel Heating &amp; Air</span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#estimate">Estimate</a>
+          <a href="#check">AC checker</a>
+          <a href="#work">Our work</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <span class="header__phone"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>(555) 018-4471</span></span>
+        <a class="qpill" href="#quote" data-qpill hidden><span class="qpill__n">0</span><span>Quote</span></a>
+        <a class="btn btn--primary btn--sm header__cta" href="#quote">Free estimate</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+
+    <div class="sheet" id="sheet" hidden>
+      <div class="sheet__bg"></div>
+      <div class="sheet__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="sheet__top">
+          <span class="brand"><span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></span><span>Kestrel Heating &amp; Air</span></span>
+          <button class="burger" type="button" data-close aria-label="Close menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <a class="sheet__link" href="#services">Services <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#estimate">Estimate <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#check">AC checker <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#work">Our work <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#faq">FAQ <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#quote">Free estimate <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="sheet__foot">
+          <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (555) 018-4471 (concept number)</span>
+          <span>Every day 6am–10pm</span>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="top" style="--hero-pos: 70% 50%">
+        <div class="hero__media">
+          <img src="/img/hvac/hero-1400.webp" srcset="/img/hvac/hero-640.webp 640w, /img/hvac/hero-960.webp 960w, /img/hvac/hero-1400.webp 1400w, /img/hvac/hero-1800.webp 1800w" sizes="100vw" width="1400" height="1097" alt="Outdoor central air conditioning condenser beside a house surrounded by green plants" fetchpriority="high" />
+        </div>
+        <div class="wrap hero__grid">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Phoenix heating &amp; cooling · concept site</span>
+            <h1>When it's 115° outside, <em>your AC can't take a day off.</em></h1>
+            <p class="hero__lead">Same-day AC repair, honest replacement quotes and maintenance plans built for desert summers. Upfront prices before we start.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--primary" href="#quote" data-magnetic>Get my free estimate <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost-dark" href="#check">What's wrong with my AC?</a>
+            </div>
+            <ul class="chips">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Same-day repair visits</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Upfront, flat-rate pricing</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Financing options</li>
+            </ul>
+          </div>
+          <form class="zip" id="zipForm" data-zips="850,851,852,853" data-area="Phoenix metro" novalidate>
+            <h2>Do we serve your street?</h2>
+            <p>Enter your ZIP to see if we cover your area.</p>
+            <div class="zip__row">
+              <label class="sr-only" for="zipIn">ZIP code</label>
+              <input id="zipIn" name="zipcheck" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="ZIP code" />
+              <button class="btn btn--primary" type="submit">Check</button>
+            </div>
+            <p class="zip__msg" id="zipMsg" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="What you can count on">
+        <div class="wrap">
+          <ul class="strip__list">
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 21a9 9 0 1 0 0-18 9 9 0 0 0 0 18zM12 7v5l3 2"/></svg><div><strong>Same-day visits</strong><span>Call before noon and a technician comes out today.</span></div></li>
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M16.5 7.5c-.7-1.4-2.4-2-4.5-2-2.5 0-4 1.2-4 3s1.6 2.5 4 3 4 1.3 4 3.2-1.7 3-4.2 3c-2.2 0-3.9-.8-4.6-2.3"/></svg><div><strong>Upfront prices</strong><span>You approve a flat price before any repair begins.</span></div></li>
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14 14.8V4a2 2 0 0 0-4 0v10.8a4 4 0 1 0 4 0zM12 9v8"/></svg><div><strong>Sized for the desert</strong><span>Load calculations so your new system isn't too small or too big.</span></div></li>
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><div><strong>Repair warranty</strong><span>Parts and labour on every repair covered in writing.</span></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="svcTitle">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Services</span>
+            <h2 id="svcTitle">Cooling and heating, <em>handled.</em></h2>
+            <p>From a quick capacitor swap to a whole new high-efficiency system.</p>
+          </header>
+          <ul class="services">
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5 2.5-2.5z"/></svg></span>
+              <h3>AC repair</h3>
+              <p>Diagnose and fix most problems in a single visit.</p>
+              <div class="svc__more"><div><ul><li>Capacitors, contactors, fan motors</li><li>Refrigerant leak checks</li><li>Flat price before work</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$129 visit</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-repair" data-name="AC repair" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></span>
+              <h3>AC replacement</h3>
+              <p>Right-sized, high-efficiency systems installed in a day.</p>
+              <div class="svc__more"><div><ul><li>Manual J load calculation</li><li>Old unit hauled away</li><li>Thermostat setup</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$7,400</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-replace" data-name="AC replacement" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M13 2 4 14h7l-1 8 9-12h-7l1-8z"/></svg></span>
+              <h3>Heat pumps</h3>
+              <p>One system for cooling and heating, very efficient.</p>
+              <div class="svc__more"><div><ul><li>Cool in summer, heat in winter</li><li>Lower running costs</li><li>Ask about rebates</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$8,600</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-heatpump" data-name="Heat pumps" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></span>
+              <h3>Tune-ups &amp; plans</h3>
+              <p>Spring and fall checkups that catch problems early.</p>
+              <div class="svc__more"><div><ul><li>21-point AC check</li><li>Coil and drain cleaning</li><li>Priority booking for members</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$89</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-tuneup" data-name="Tune-ups &amp; plans" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 8h11a3 3 0 1 0-3-3M3 12h16a3 3 0 1 1-3 3M3 16h8"/></svg></span>
+              <h3>Ductwork</h3>
+              <p>Seal or replace leaky ducts that waste cold air.</p>
+              <div class="svc__more"><div><ul><li>Duct leakage testing</li><li>Attic duct replacement</li><li>Balancing room temperatures</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$1,500</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-ducts" data-name="Ductwork" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 12c0-4 1-8 4-8s3 4-4 8zM12 12c4 0 8 1 8 4s-4 3-8-4zM12 12c0 4-1 8-4 8s-3-4 4-8zM12 12c-4 0-8-1-8-4s4-3 8 4z"/></svg></span>
+              <h3>Indoor air quality</h3>
+              <p>Filters and purifiers for dust and allergy season.</p>
+              <div class="svc__more"><div><ul><li>Media air filters</li><li>UV air purifiers</li><li>Smart thermostats</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$350</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-air" data-name="Indoor air quality" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section dark" id="estimate" aria-labelledby="estTitle" style="background: var(--ink-2)">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Price estimator</span>
+            <h2 id="estTitle">What will a new system cost <em>to buy and to run?</em></h2>
+            <p>Pick your home size and system. You'll see the price range and the yearly cooling cost in Phoenix heat.</p>
+          </header>
+          <div class="est">
+            <form class="panel" id="estForm" style="color: var(--ink)" aria-label="Estimator inputs">
+            <div class="field">
+              <div class="field__top"><label for="f-area">Home size</label><output for="f-area">1900</output></div>
+              <input type="range" id="f-area" name="area" min="800" max="4500" step="100" value="1900" data-unit="sq ft" />
+              
+            </div>
+            <fieldset class="field">
+              <legend>System type</legend>
+              <div class="seg">
+                <label><input type="radio" name="system" value="ac" checked /><span>Central AC</span></label>
+                <label><input type="radio" name="system" value="hp" /><span>Heat pump</span></label>
+                <label><input type="radio" name="system" value="combo" /><span>AC + gas furnace</span></label>
+              </div>
+              
+            </fieldset>
+            <fieldset class="field">
+              <legend>Efficiency (SEER2)</legend>
+              <div class="seg">
+                <label><input type="radio" name="seer" value="14" checked /><span>Standard 14.3</span></label>
+                <label><input type="radio" name="seer" value="16" /><span>High 16</span></label>
+                <label><input type="radio" name="seer" value="18" /><span>Premium 18+</span></label>
+              </div>
+              <p class="hint">Higher SEER2 costs more up front and less every month.</p>
+            </fieldset>
+            <fieldset class="field">
+              <legend>Ductwork</legend>
+              <div class="seg">
+                <label><input type="radio" name="ducts" value="keep" checked /><span>Keep existing</span></label>
+                <label><input type="radio" name="ducts" value="repair" /><span>Seal &amp; repair</span></label>
+                <label><input type="radio" name="ducts" value="new" /><span>Replace ducts</span></label>
+              </div>
+              
+            </fieldset>
+            </form>
+            <div class="result reveal" aria-live="polite" aria-atomic="false">
+              <div>
+                <p class="result__label">Estimated installed price</p>
+                <p class="result__price"><span id="estLow">$0</span> – <span id="estHigh">$0</span></p>
+              </div>
+              <ul class="result__metrics">
+                <li><b data-m="a">–</b><small>system size</small></li>
+                <li><b data-m="b">–</b><small>est. yearly cooling cost</small></li>
+                <li><b data-m="c">–</b><small>yearly saving vs a SEER 10 unit</small></li>
+                <li><b data-m="d">–</b><small>ductwork</small></li>
+              </ul>
+              <div class="bars" id="estBars" aria-label="Where the money goes"></div>
+              <p class="result__note">A rough range for a concept site. Running costs assume about 2,800 cooling hours a year and $0.14 per kWh. Your real price needs a home visit and a load calculation.</p>
+              <a class="btn btn--primary" href="#quote">Lock in a real quote <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="check" aria-labelledby="checkTitle">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">AC trouble checker</span>
+            <h2 id="checkTitle">AC acting up? <em>Find out how urgent it is.</em></h2>
+            <p>Tick what's happening. You'll get an urgency level, the likely fix and safe things to try first.</p>
+          </header>
+          <div class="check">
+            <div class="check__media reveal"><img src="/img/hvac/check-800.webp" srcset="/img/hvac/check-480.webp 480w, /img/hvac/check-800.webp 800w, /img/hvac/check-1200.webp 1200w" sizes="(min-width: 1000px) 40vw, 100vw" width="800" height="576" alt="Technician working on the electrical panel of an outdoor unit" loading="lazy" decoding="async" /></div>
+            <div class="panel reveal">
+              <form id="checkForm" novalidate>
+                <fieldset style="border: 0; padding: 0">
+                  <legend class="field__label">What is your system doing?</legend>
+                  <ul class="symptoms">
+                    <li class="symptom"><input type="checkbox" id="s-warm" value="warm" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-warm">Blowing warm air</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-off" value="off" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-off">Won't turn on at all</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-ice" value="ice" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-ice">Ice on the pipes or the indoor coil</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-noise" value="noise" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-noise">Buzzing, grinding or banging</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-water" value="water" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-water">Water pooling around the indoor unit</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-bill" value="bill" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-bill">Power bill much higher than last summer</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-age" value="age" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-age">System is 12 years old or more</label></span></li>
+                  </ul>
+                </fieldset>
+                <button class="btn btn--primary" type="submit" aria-disabled="true">See what it means <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                <p class="check-empty" id="checkEmpty" hidden>Tick at least one thing you have noticed.</p>
+              </form>
+              <div class="verdict" id="verdict" tabindex="-1" hidden>
+                <div class="verdict__top">
+                  <div class="gauge" aria-hidden="true"><svg viewBox="0 0 76 76"><circle class="g-bg" cx="38" cy="38" r="32" /><circle class="g-fg" cx="38" cy="38" r="32" /></svg><b>1/4</b></div>
+                  <div>
+                    <p class="verdict__lvl">–</p>
+                    <p class="verdict__svc"></p>
+                  </div>
+                </div>
+                <div>
+                  <p class="field__label">What to do right now</p>
+                  <ol></ol>
+                </div>
+                <div class="verdict__actions">
+                  <button class="btn btn--primary btn--sm" type="button" data-book>Book this visit <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                </div>
+                <p class="hint">This checker gives general guidance only. If you smell gas, see sparks or water near electrics, leave the area and call 911.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="options" aria-labelledby="optTitle" style="padding-top: 0">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Systems</span>
+            <h2 id="optTitle">Three ways to stay cool. <em>We'll size the right one.</em></h2>
+            <p>Every system is sized with a load calculation, not a guess.</p>
+          </header>
+          <ul class="options">
+            <li class="opt reveal">
+              <div class="opt__img"><img src="/img/hvac/card1-800.webp" srcset="/img/hvac/card1-480.webp 480w, /img/hvac/card1-800.webp 800w, /img/hvac/card1-1200.webp 1200w" sizes="(min-width: 700px) 33vw, 100vw" width="800" height="576" alt="Outdoor air conditioning condensers on a rooftop" loading="lazy" decoding="async" /></div>
+              <div class="opt__body">
+                <span class="opt__tag">Most common</span>
+                <h3>Central air conditioner</h3>
+                <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Works with your existing ducts</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Lowest upfront price</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Pairs with a gas furnace for winter</span></li></ul>
+                <div class="opt__foot">
+                  <span class="opt__price">Typical <b>$6,500–11,000</b></span>
+                  <button class="btn btn--sm add-btn" type="button" data-add="o-central" data-name="Central air conditioner" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+                </div>
+              </div>
+            </li>
+            <li class="opt reveal">
+              <div class="opt__img"><img src="/img/hvac/card2-800.webp" srcset="/img/hvac/card2-480.webp 480w, /img/hvac/card2-800.webp 800w, /img/hvac/card2-1200.webp 1200w" sizes="(min-width: 700px) 33vw, 100vw" width="800" height="576" alt="Outdoor heat pump unit against a blue wall" loading="lazy" decoding="async" /></div>
+              <div class="opt__body">
+                <span class="opt__tag">Most efficient</span>
+                <h3>Heat pump</h3>
+                <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Cools and heats with one system</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Lower monthly running cost</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Often qualifies for rebates</span></li></ul>
+                <div class="opt__foot">
+                  <span class="opt__price">Typical <b>$7,500–13,000</b></span>
+                  <button class="btn btn--sm add-btn" type="button" data-add="o-hp" data-name="Heat pump" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+                </div>
+              </div>
+            </li>
+            <li class="opt reveal">
+              <div class="opt__img"><img src="/img/hvac/card3-800.webp" srcset="/img/hvac/card3-480.webp 480w, /img/hvac/card3-800.webp 800w, /img/hvac/card3-1200.webp 1200w" sizes="(min-width: 700px) 33vw, 100vw" width="800" height="576" alt="Wall-mounted ductless mini-split outdoor unit" loading="lazy" decoding="async" /></div>
+              <div class="opt__body">
+                <span class="opt__tag">No ducts needed</span>
+                <h3>Ductless mini-split</h3>
+                <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Perfect for additions and garages</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Each room set to its own temperature</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Quiet and very efficient</span></li></ul>
+                <div class="opt__foot">
+                  <span class="opt__price">Typical <b>$3,800–6,000 per zone</b></span>
+                  <button class="btn btn--sm add-btn" type="button" data-add="o-split" data-name="Ductless mini-split" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section dark" id="work" aria-labelledby="workTitle">
+        <div class="wrap">
+          <div class="work__head section-head reveal" style="max-width: none">
+            <div style="max-width: 640px">
+              <span class="eyebrow">Sample projects</span>
+              <h2 id="workTitle">Homes we'd keep <em>cool all summer.</em></h2>
+              <p>Tap a project to see the scope, equipment and timeline.</p>
+            </div>
+            <div class="work__nav">
+              <button class="icon-btn" id="workPrev" type="button" aria-label="Previous projects" aria-controls="track"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="icon-btn" id="workNext" type="button" aria-label="Next projects" aria-controls="track"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+          <ul class="track" id="track" tabindex="0" aria-label="Sample projects, scroll sideways">
+            <li><button class="proj" type="button" data-i="0" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/hvac/proj1-800.webp" srcset="/img/hvac/proj1-480.webp 480w, /img/hvac/proj1-800.webp 800w, /img/hvac/proj1-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Mini-split outdoor unit mounted on a dark brick wall" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Scottsdale · Mini-split</small><strong>Cooling a hot garage workshop</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="1" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/hvac/proj2-800.webp" srcset="/img/hvac/proj2-480.webp 480w, /img/hvac/proj2-800.webp 800w, /img/hvac/proj2-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Outdoor air conditioning unit on a pink wall" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Tempe · Replacement</small><strong>Replacing a 17-year-old AC</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="2" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/hvac/proj3-800.webp" srcset="/img/hvac/proj3-480.webp 480w, /img/hvac/proj3-800.webp 800w, /img/hvac/proj3-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Outdoor air conditioning unit mounted under a roof edge" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Mesa · Repair</small><strong>Same-day capacitor and fan motor</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="3" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/hvac/proj4-800.webp" srcset="/img/hvac/proj4-480.webp 480w, /img/hvac/proj4-800.webp 800w, /img/hvac/proj4-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Technician on a ladder working on ducts in a ceiling" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Phoenix · Ductwork</small><strong>Fixing a hot upstairs bedroom</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="4" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/hvac/proj5-800.webp" srcset="/img/hvac/proj5-480.webp 480w, /img/hvac/proj5-800.webp 800w, /img/hvac/proj5-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Technician working on wiring inside an electrical panel" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Chandler · Heat pump</small><strong>Gas furnace to heat pump</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="5" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/hvac/proj6-800.webp" srcset="/img/hvac/proj6-480.webp 480w, /img/hvac/proj6-800.webp 800w, /img/hvac/proj6-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Row of outdoor condenser units on a rooftop" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Gilbert · Maintenance</small><strong>Spring tune-up plan for a duplex</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+          </ul>
+          <p class="work__note">Sample projects for this concept site. Photos are stock images from Unsplash.</p>
+        </div>
+      </section>
+
+      <section class="section" id="process" aria-labelledby="procTitle">
+        <div class="wrap process-grid">
+          <header class="section-head reveal">
+            <span class="eyebrow">How it works</span>
+            <h2 id="procTitle">From call to cool air, <em>in five steps.</em></h2>
+            <p>You see the price before we touch anything.</p>
+          </header>
+          <ol class="steps">
+            <span class="steps__line" aria-hidden="true"></span>
+            <li class="reveal"><h3>Book a visit</h3><p>Call or use the form. Same-day slots for repairs when you book before noon.</p></li>
+            <li class="reveal"><h3>Diagnosis</h3><p>A technician finds the cause and explains it in plain words, with photos.</p></li>
+            <li class="reveal"><h3>Flat price</h3><p>You get a written flat price and approve it before work begins.</p></li>
+            <li class="reveal"><h3>Fix or install</h3><p>Most repairs are done on the spot. Replacements are usually done in one day.</p></li>
+            <li class="reveal"><h3>Check and clean up</h3><p>We test temperatures at the vents, clean up and leave your warranty in writing.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="crewTitle" style="padding-top: 0">
+        <div class="wrap">
+          <div class="crew reveal">
+            <div class="crew__img"><img src="/img/hvac/crew-800.webp" srcset="/img/hvac/crew-480.webp 480w, /img/hvac/crew-800.webp 800w, /img/hvac/crew-1200.webp 1200w" sizes="(min-width: 700px) 50vw, 100vw" width="800" height="576" alt="Smiling HVAC technician in a blue work jacket" loading="lazy" decoding="async" /></div>
+            <div class="crew__body">
+              <span class="eyebrow">Our promise</span>
+              <h2 id="crewTitle">Technicians who <em>explain, not upsell.</em></h2>
+              <p>Our techs are paid for fixing it right, not for selling you a new system.</p>
+              <ul class="crew__list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Trained, background-checked technicians</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Shoe covers and drop cloths inside your home</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Photos of the problem before any repair</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Parts and labour warranty in writing</span></li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faqTitle" style="padding-top: 0">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2 id="faqTitle">Heating and cooling questions, <em>answered.</em></h2>
+          </header>
+          <div class="faq">
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-0" id="fq-0">Should I repair or replace my AC? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-0" role="region" aria-labelledby="fq-0" aria-hidden="true"><div><p>A simple rule: if the system is over 12 years old and the repair costs more than a third of a new one, replacing usually saves money. We show you both prices so you can decide.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-1" id="fq-1">What size AC does my house need? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-1" role="region" aria-labelledby="fq-1" aria-hidden="true"><div><p>It depends on insulation, windows, sun exposure and ducts, not just square feet. We do a load calculation so the system isn't too small or too big.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-2" id="fq-2">How long does a replacement take? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-2" role="region" aria-labelledby="fq-2" aria-hidden="true"><div><p>Most replacements take one day. Heat pump conversions or new ductwork can take a second day.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-3" id="fq-3">What does SEER2 mean? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-3" role="region" aria-labelledby="fq-3" aria-hidden="true"><div><p>It's the efficiency rating for cooling. Higher numbers use less electricity for the same cooling. Our estimator shows what that means for your yearly bill.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-4" id="fq-4">Do you offer financing? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-4" role="region" aria-labelledby="fq-4" aria-hidden="true"><div><p>Yes, with monthly payment options for approved buyers. We go through them with you during the quote.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-5" id="fq-5">How often should I service my AC? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-5" role="region" aria-labelledby="fq-5" aria-hidden="true"><div><p>Twice a year in Phoenix: spring for cooling and fall for heating. Change the air filter every one to three months.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark quote" id="quote" aria-labelledby="quoteTitle">
+        <div class="quote__bg" aria-hidden="true"><img src="/img/hvac/cta-1000.webp" srcset="/img/hvac/cta-640.webp 640w, /img/hvac/cta-1000.webp 1000w, /img/hvac/cta-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async" width="1000" height="667" /></div>
+        <div class="wrap quote__grid">
+          <div class="quote__intro reveal">
+            <span class="eyebrow">Free estimate</span>
+            <h2 id="quoteTitle" class="section-head" style="margin: 12px 0 0; font-size: clamp(1.9rem, 4.6vw, 3rem)">Get your free AC estimate.</h2>
+            <p>Three short steps. For repairs, we'll call you back to confirm a visit time.</p>
+            <ul class="crew__list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Flat price before any work</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Same-day repair slots</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>No pressure to replace</span></li></ul>
+          </div>
+          <form class="form reveal" id="quoteForm" data-zips="850,851,852,853" novalidate aria-labelledby="quoteTitle">
+            <div class="form__body">
+              <ol class="form__steps">
+                <li aria-current="step">1. The job</li>
+                <li>2. Details</li>
+                <li>3. Contact</li>
+              </ol>
+              <div class="fstep">
+                <h3 tabindex="-1">What do you need?</h3>
+                <div class="ff">
+                  <label for="q-service">Service</label>
+                  <select id="q-service" name="service" data-rule="service" aria-describedby="service-err">
+                    <option value="">Choose a service</option>
+                    <option>AC repair</option>
+                    <option>AC replacement</option>
+                    <option>Heat pumps</option>
+                    <option>Tune-ups &amp; plans</option>
+                    <option>Ductwork</option>
+                    <option>Indoor air quality</option>
+                  </select>
+                  <p class="ff__err" id="service-err"></p>
+                </div>
+                <div class="ff">
+                  <label for="q-zip">ZIP code of the property</label>
+                  <input id="q-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" data-rule="zip" aria-describedby="zip-err" />
+                  <p class="ff__err" id="zip-err"></p>
+                </div>
+              </div>
+              <div class="fstep" hidden>
+                <h3 tabindex="-1">A few details</h3>
+                <div class="ff">
+                  <span class="ff__label">Added to your quote</span>
+                  <ul class="picked" id="fPicked"></ul>
+                  <p class="hint" id="fPickedNone">Nothing yet. Use "Add to quote" on any service or option, or skip this.</p>
+                </div>
+                <div class="ff">
+                  <span class="ff__label">Your estimator range</span>
+                  <p id="fEstimate" style="font-weight: 600">Move the estimator to see a range.</p>
+                </div>
+                <fieldset class="ff" style="border: 0; padding: 0">
+                  <legend class="ff__label">When do you need us?</legend>
+                  <div class="seg" style="margin-top: 8px">
+                    <label><input type="radio" name="timing" value="Today" data-rule="timing" aria-describedby="timing-err" /><span>Today</span></label>
+                    <label><input type="radio" name="timing" value="This week" data-rule="timing" aria-describedby="timing-err" /><span>This week</span></label>
+                    <label><input type="radio" name="timing" value="This month" data-rule="timing" aria-describedby="timing-err" /><span>This month</span></label>
+                    <label><input type="radio" name="timing" value="Just planning" data-rule="timing" aria-describedby="timing-err" /><span>Just planning</span></label>
+                  </div>
+                  <p class="ff__err" id="timing-err"></p>
+                </fieldset>
+                <div class="ff">
+                  <label for="q-msg">Anything we should know? <span class="hint">(optional)</span></label>
+                  <textarea id="q-msg" name="message" rows="3"></textarea>
+                </div>
+              </div>
+              <div class="fstep" hidden>
+                <h3 tabindex="-1">How do we reach you?</h3>
+                <div class="ff">
+                  <label for="q-name">Full name</label>
+                  <input id="q-name" name="name" autocomplete="name" data-rule="name" aria-describedby="name-err" />
+                  <p class="ff__err" id="name-err"></p>
+                </div>
+                <div class="ff__row">
+                  <div class="ff">
+                    <label for="q-phone">Phone</label>
+                    <input id="q-phone" name="phone" type="tel" autocomplete="tel" data-rule="phone" aria-describedby="phone-err" />
+                    <p class="ff__err" id="phone-err"></p>
+                  </div>
+                  <div class="ff">
+                    <label for="q-email">Email</label>
+                    <input id="q-email" name="email" type="email" autocomplete="email" data-rule="email" aria-describedby="email-err" />
+                    <p class="ff__err" id="email-err"></p>
+                  </div>
+                </div>
+              </div>
+              <div class="form__nav">
+                <button class="btn" id="fBack" type="button" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Back</button>
+                <button class="btn btn--primary" id="fNext" type="button"><span class="fNext__t">Continue</span> <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              </div>
+              <p class="form__status" id="fStatus" role="status"></p>
+            </div>
+            <div class="done" id="fDone" hidden>
+              <svg class="done__check" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" /><path d="M26 43l11 11 21-23" /></svg>
+              <h3 tabindex="-1">Thanks, <span data-first></span>. Your request is ready.</h3>
+              <p class="done__honest"><strong>Concept site:</strong> nothing was sent. On a live site this request would go straight to the office, and you would get a call back the same business day.</p>
+              <button class="btn" id="fAgain" type="button">Start a new request</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div>
+            <a class="brand" href="#top"><span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 2v20M4.9 6l14.2 12M19.1 6 4.9 18M9 4l3 2 3-2M9 20l3-2 3 2"/></svg></span><span>Kestrel Heating &amp; Air</span></a>
+            <p style="margin-top: 12px; max-width: 46ch">AC repair, replacement and maintenance across the Phoenix metro.</p>
+            <p style="margin-top: 12px">(555) 018-4471 · Every day 6am–10pm</p>
+          </div>
+          <div>
+            <h3>On this page</h3>
+            <ul><li><a href="#services">Services</a></li><li><a href="#estimate">Estimate</a></li><li><a href="#check">AC checker</a></li><li><a href="#work">Our work</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Free estimate</a></li></ul>
+          </div>
+          <div>
+            <h3>More concept sites</h3>
+            <ul>
+              <li><a href="/roofing/">Halden Roofing (Roofing)</a></li>
+              <li><a href="/plumbing/">Tidewell Plumbing (Plumbing)</a></li>
+              <li><a href="/">All three sites</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__legal">
+          <p>Kestrel Heating &amp; Air is a concept brand made to show a website design. The company, phone number, prices and projects are examples, and the forms do not send anything.</p>
+          <p>Design and build: <a href="https://zainaliarif.com" rel="noopener">Zain Ali Arif</a>. Photos: <a href="/credits/">Unsplash photographers</a>.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="mbar" id="mbar">
+      <a class="btn btn--ghost-dark" href="#check">AC checker</a>
+      <a class="btn btn--primary" href="#quote">Free estimate <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+
+    <dialog class="pdialog" id="projDialog" aria-labelledby="pdTitle" aria-describedby="pdDesc">
+      <button class="pdialog__close" type="button" aria-label="Close project"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="pdialog__img"><img src="" alt="" width="1200" height="864" /></div>
+      <div class="pdialog__body">
+        <span class="eyebrow" id="pdTag"></span>
+        <h3 id="pdTitle"></h3>
+        <p id="pdDesc"></p>
+        <dl></dl>
+        <p class="hint">Status: sample project for a concept site.</p>
+        <div class="pdialog__actions">
+          <button class="btn btn--primary" type="button" data-like>Get a quote like this <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toasts" id="toasts"></div>
+    <p class="sr-only" id="live" aria-live="polite"></p>
+    <script type="application/json" id="projCfg">[{"title":"Cooling a hot garage workshop","tag":"Scottsdale · Mini-split","desc":"The owners wanted to use their garage gym in summer. We installed a single-zone ductless mini-split with a wall-mounted outdoor unit.","facts":[["System","1-zone mini-split"],["Install","1 day"],["Ducts","None needed"],["Control","Phone app"]],"service":"AC replacement","alt":"Mini-split outdoor unit mounted on a dark brick wall","img":"/img/hvac/proj1-1200.webp","srcset":"/img/hvac/proj1-480.webp 480w, /img/hvac/proj1-800.webp 800w, /img/hvac/proj1-1200.webp 1200w"},{"title":"Replacing a 17-year-old AC","tag":"Tempe · Replacement","desc":"An old system kept failing every July. We replaced it with a correctly sized 16 SEER2 unit and sealed the leaky return duct.","facts":[["Old system","17 years, SEER 10"],["New system","3.5 tons, 16 SEER2"],["Install","1 day"],["Extra","Return duct sealed"]],"service":"AC replacement","alt":"Outdoor air conditioning unit on a pink wall","img":"/img/hvac/proj2-1200.webp","srcset":"/img/hvac/proj2-480.webp 480w, /img/hvac/proj2-800.webp 800w, /img/hvac/proj2-1200.webp 1200w"},{"title":"Same-day capacitor and fan motor","tag":"Mesa · Repair","desc":"The AC was humming but not cooling on a 112° afternoon. We diagnosed a failed capacitor and worn fan motor and fixed both the same day.","facts":[["Problem","No cooling"],["Cause","Capacitor & fan motor"],["Visit","Same day"],["Time on site","90 minutes"]],"service":"AC repair","alt":"Outdoor air conditioning unit mounted under a roof edge","img":"/img/hvac/proj3-1200.webp","srcset":"/img/hvac/proj3-480.webp 480w, /img/hvac/proj3-800.webp 800w, /img/hvac/proj3-1200.webp 1200w"},{"title":"Fixing a hot upstairs bedroom","tag":"Phoenix · Ductwork","desc":"One bedroom was always 6° warmer. We tested the ducts, found a crushed attic run and replaced it, then balanced the airflow.","facts":[["Problem","Hot bedroom"],["Cause","Crushed attic duct"],["Fix","New duct run"],["Time on site","Half a day"]],"service":"Ductwork","alt":"Technician on a ladder working on ducts in a ceiling","img":"/img/hvac/proj4-1200.webp","srcset":"/img/hvac/proj4-480.webp 480w, /img/hvac/proj4-800.webp 800w, /img/hvac/proj4-1200.webp 1200w"},{"title":"Gas furnace to heat pump","tag":"Chandler · Heat pump","desc":"The family wanted one efficient system for summer and winter. We replaced the AC and furnace with a heat pump and air handler.","facts":[["System","Heat pump, 4 tons"],["Efficiency","17 SEER2"],["Install","1–2 days"],["Extra","Smart thermostat"]],"service":"Heat pumps","alt":"Technician working on wiring inside an electrical panel","img":"/img/hvac/proj5-1200.webp","srcset":"/img/hvac/proj5-480.webp 480w, /img/hvac/proj5-800.webp 800w, /img/hvac/proj5-1200.webp 1200w"},{"title":"Spring tune-up plan for a duplex","tag":"Gilbert · Maintenance","desc":"Two units, one plan. We clean coils, test refrigerant and clear drains every spring and fall so summer breakdowns don't happen.","facts":[["Units","2"],["Visits","Spring & fall"],["Includes","Coil & drain cleaning"],["Booking","Priority"]],"service":"Tune-ups & plans","alt":"Row of outdoor condenser units on a rooftop","img":"/img/hvac/proj6-1200.webp","srcset":"/img/hvac/proj6-480.webp 480w, /img/hvac/proj6-800.webp 800w, /img/hvac/proj6-1200.webp 1200w"}]</script>
+    <script type="application/json" id="checkCfg">{"symptoms":[{"id":"warm","label":"Blowing warm air","urg":2,"svc":"AC repair","tip":"Check the thermostat is on Cool and set below room temperature, and that the breaker hasn't tripped."},{"id":"off","label":"Won't turn on at all","urg":3,"svc":"AC repair","tip":"Check the breaker and the thermostat batteries. If it's over 100° inside, move vulnerable people somewhere cool now."},{"id":"ice","label":"Ice on the pipes or the indoor coil","urg":2,"svc":"AC repair","tip":"Turn the system off and set the fan to On so the ice melts. Running it frozen can damage the compressor."},{"id":"noise","label":"Buzzing, grinding or banging","urg":2,"svc":"AC repair","tip":"Turn the system off to protect the motor and compressor until a technician looks at it."},{"id":"water","label":"Water pooling around the indoor unit","urg":1,"svc":"AC repair","tip":"The drain line is likely clogged. Shut the system off and soak up the water to protect floors."},{"id":"bill","label":"Power bill much higher than last summer","urg":1,"svc":"Tune-ups & plans","tip":"Change the air filter today. A dirty filter alone can raise cooling costs noticeably."},{"id":"age","label":"System is 12 years old or more","urg":0,"svc":"AC replacement","tip":"Plan a replacement before peak summer, when installs book out and breakdowns cost more."}]}</script>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>

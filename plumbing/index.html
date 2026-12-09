@@ -1,0 +1,605 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Tidewell Plumbing · Emergency plumber &amp; water heaters in Atlanta (concept)</title>
+    <meta name="description" content="Concept website for an Atlanta plumbing company: plumbing price guide, emergency triage checker, water heater options and a 3-step free estimate form." />
+    <meta name="theme-color" content="#0a1b1f" />
+    <link rel="canonical" href="https://homepro-pack.vercel.app/plumbing/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:title" content="Tidewell Plumbing · Emergency plumber &amp; water heaters in Atlanta (concept)" />
+    <meta property="og:description" content="Concept website for an Atlanta plumbing company: plumbing price guide, emergency triage checker, water heater options and a 3-step free estimate form." />
+    <meta property="og:url" content="https://homepro-pack.vercel.app/plumbing/" />
+    <meta property="og:image" content="https://homepro-pack.vercel.app/img/plumb/og.jpg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="preload" href="/fonts/archivo.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href="/fonts/inter.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="/css/style.css" />
+    <script src="/js/flag.js"></script>
+  </head>
+  <body class="t-plumb" data-niche="plumb">
+    <a class="skip" href="#main">Skip to content</a>
+    <div class="progress" id="progress" aria-hidden="true"></div>
+
+    <header class="header" id="header">
+      <div class="wrap header__in">
+        <a class="brand" href="#top">
+          <span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span>
+          <span>Tidewell Plumbing</span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="#services">Services</a>
+          <a href="#estimate">Estimate</a>
+          <a href="#check">Emergency check</a>
+          <a href="#work">Our work</a>
+          <a href="#faq">FAQ</a>
+        </nav>
+        <span class="header__phone"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><span>(555) 016-8830</span></span>
+        <a class="qpill" href="#quote" data-qpill hidden><span class="qpill__n">0</span><span>Quote</span></a>
+        <a class="btn btn--primary btn--sm header__cta" href="#quote">Free estimate</a>
+        <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="sheet" aria-label="Menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+      </div>
+    </header>
+
+    <div class="sheet" id="sheet" hidden>
+      <div class="sheet__bg"></div>
+      <div class="sheet__panel" role="dialog" aria-modal="true" aria-label="Menu">
+        <div class="sheet__top">
+          <span class="brand"><span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><span>Tidewell Plumbing</span></span>
+          <button class="burger" type="button" data-close aria-label="Close menu"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+        </div>
+        <a class="sheet__link" href="#services">Services <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#estimate">Estimate <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#check">Emergency check <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#work">Our work <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#faq">FAQ <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <a class="sheet__link" href="#quote">Free estimate <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <div class="sheet__foot">
+          <span><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg> (555) 016-8830 (concept number)</span>
+          <span>Office 7am–7pm, emergencies 24/7</span>
+        </div>
+      </div>
+    </div>
+
+    <main id="main" tabindex="-1">
+      <section class="hero" id="top" style="--hero-pos: 50% 50%">
+        <div class="hero__media">
+          <img src="/img/plumb/hero-1400.webp" srcset="/img/plumb/hero-640.webp 640w, /img/plumb/hero-960.webp 960w, /img/plumb/hero-1400.webp 1400w, /img/plumb/hero-1800.webp 1800w" sizes="100vw" width="1400" height="1050" alt="Plumber's hand fixing the pipes under a bathroom sink lit in blue" fetchpriority="high" />
+        </div>
+        <div class="wrap hero__grid">
+          <div>
+            <span class="eyebrow"><span class="eyebrow__dot"></span>Atlanta plumbing · concept site</span>
+            <h1>Leak at 2 a.m.? <em>A real plumber picks up.</em></h1>
+            <p class="hero__lead">Emergency repairs any hour, water heaters installed the same day, and clear prices before we start. Licensed plumbers, not call centres.</p>
+            <div class="hero__ctas">
+              <a class="btn btn--primary" href="#quote" data-magnetic>Get my free estimate <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              <a class="btn btn--ghost-dark" href="#check">Is this an emergency?</a>
+            </div>
+            <ul class="chips">
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>24/7 emergency service</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Price before we start</li>
+              <li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg>Same-day water heaters</li>
+            </ul>
+          </div>
+          <form class="zip" id="zipForm" data-zips="300,301,302,303,311" data-area="metro Atlanta" novalidate>
+            <h2>Do we serve your street?</h2>
+            <p>Enter your ZIP to see if we cover your area.</p>
+            <div class="zip__row">
+              <label class="sr-only" for="zipIn">ZIP code</label>
+              <input id="zipIn" name="zipcheck" inputmode="numeric" autocomplete="postal-code" maxlength="5" placeholder="ZIP code" />
+              <button class="btn btn--primary" type="submit">Check</button>
+            </div>
+            <p class="zip__msg" id="zipMsg" role="status"></p>
+          </form>
+        </div>
+      </section>
+
+      <section class="strip" aria-label="What you can count on">
+        <div class="wrap">
+          <ul class="strip__list">
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg><div><strong>24/7 emergencies</strong><span>Burst pipe or backup? We answer around the clock.</span></div></li>
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3v18M16.5 7.5c-.7-1.4-2.4-2-4.5-2-2.5 0-4 1.2-4 3s1.6 2.5 4 3 4 1.3 4 3.2-1.7 3-4.2 3c-2.2 0-3.9-.8-4.6-2.3"/></svg><div><strong>Price first</strong><span>You approve the price before any work starts.</span></div></li>
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 15c0-1.5 3-2 3-4M12 15c0-1.5 3-2 3-4M9 7h6"/></svg><div><strong>Same-day heaters</strong><span>Most water heaters replaced the day you call.</span></div></li>
+            <li class="reveal"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><div><strong>Clean &amp; covered</strong><span>Floor protection, cleanup and a written warranty.</span></div></li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section" id="services" aria-labelledby="svcTitle">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Services</span>
+            <h2 id="svcTitle">Every pipe, drain and heater <em>in your home.</em></h2>
+            <p>From a dripping tap to a whole-house repipe.</p>
+          </header>
+          <ul class="services">
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.5 2.1L8 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.8.6 2.8.7a2 2 0 0 1 1.7 2z"/></svg></span>
+              <h3>Emergency plumbing</h3>
+              <p>Burst pipes, major leaks and backups, any hour.</p>
+              <div class="svc__more"><div><ul><li>Night and weekend service</li><li>Water shut-off help by phone</li><li>Damage limited fast</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$195 visit</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-emergency" data-name="Emergency plumbing" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7 3h10a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2zM9 15c0-1.5 3-2 3-4M12 15c0-1.5 3-2 3-4M9 7h6"/></svg></span>
+              <h3>Water heaters</h3>
+              <p>Tank and tankless repair and replacement.</p>
+              <div class="svc__more"><div><ul><li>Same-day replacement</li><li>Old tank hauled away</li><li>Code-required parts included</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$1,700</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-heater" data-name="Water heaters" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 10h7a4 4 0 0 1 4 4v7M3 6h7a8 8 0 0 1 8 8v7M3 6v4M14 21h4"/></svg></span>
+              <h3>Drain cleaning</h3>
+              <p>Clear slow and blocked drains for good.</p>
+              <div class="svc__more"><div><ul><li>Kitchen, bath and main lines</li><li>Hydro-jetting</li><li>Camera check if it keeps coming back</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$250</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-drain" data-name="Drain cleaning" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span>
+              <h3>Leak detection &amp; repair</h3>
+              <p>Find hidden leaks without tearing up walls.</p>
+              <div class="svc__more"><div><ul><li>Acoustic and thermal detection</li><li>Slab leak repair</li><li>Water bill checks</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$350</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-leak" data-name="Leak detection &amp; repair" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 8h4l2-3h6l2 3h4v11H3zM12 17a4 4 0 1 0 0-8 4 4 0 0 0 0 8z"/></svg></span>
+              <h3>Sewer line camera</h3>
+              <p>See exactly what's inside your sewer line.</p>
+              <div class="svc__more"><div><ul><li>Video recording you keep</li><li>Root and crack detection</li><li>Before buying a home</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$325</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-sewer" data-name="Sewer line camera" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+            <li class="svc reveal">
+              <span class="svc__icon"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5 2.5-2.5z"/></svg></span>
+              <h3>Repiping</h3>
+              <p>Replace old galvanized or polybutylene pipes.</p>
+              <div class="svc__more"><div><ul><li>PEX or copper</li><li>Wall patching included</li><li>Usually 2–4 days</li></ul></div></div>
+              <div class="svc__foot">
+                <span class="svc__from">From <b>$6,500</b></span>
+                <button class="btn btn--sm add-btn" type="button" data-add="s-repipe" data-name="Repiping" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section dark" id="estimate" aria-labelledby="estTitle" style="background: var(--ink-2)">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Price estimator</span>
+            <h2 id="estTitle">What will the job cost? <em>See a fair range first.</em></h2>
+            <p>Pick the job and when you need it. No surprises when the plumber arrives.</p>
+          </header>
+          <div class="est">
+            <form class="panel" id="estForm" style="color: var(--ink)" aria-label="Estimator inputs">
+            <fieldset class="field">
+              <legend>Job</legend>
+              <div class="seg">
+                <label><input type="radio" name="job" value="tank" checked /><span>Tank water heater</span></label>
+                <label><input type="radio" name="job" value="tankless" /><span>Tankless heater</span></label>
+                <label><input type="radio" name="job" value="leak" /><span>Leak repair</span></label>
+                <label><input type="radio" name="job" value="drain" /><span>Drain clearing</span></label>
+                <label><input type="radio" name="job" value="sewer" /><span>Sewer camera</span></label>
+                <label><input type="radio" name="job" value="repipe" /><span>Whole-home repipe</span></label>
+              </div>
+              
+            </fieldset>
+            <div class="field">
+              <div class="field__top"><label for="f-baths">Bathrooms in the home</label><output for="f-baths">2</output></div>
+              <input type="range" id="f-baths" name="baths" min="1" max="5" step="1" value="2" data-unit="" />
+              <p class="hint">Sets the water heater size and how much pipe a repipe needs.</p>
+            </div>
+            <fieldset class="field">
+              <legend>When</legend>
+              <div class="seg">
+                <label><input type="radio" name="timing" value="scheduled" checked /><span>Scheduled</span></label>
+                <label><input type="radio" name="timing" value="sameday" /><span>Same day</span></label>
+                <label><input type="radio" name="timing" value="night" /><span>After hours</span></label>
+              </div>
+              
+            </fieldset>
+            <fieldset class="field">
+              <legend>Access</legend>
+              <div class="seg">
+                <label><input type="radio" name="access" value="easy" checked /><span>Easy to reach</span></label>
+                <label><input type="radio" name="access" value="wall" /><span>Behind a wall or ceiling</span></label>
+              </div>
+              
+            </fieldset>
+            </form>
+            <div class="result reveal" aria-live="polite" aria-atomic="false">
+              <div>
+                <p class="result__label">Estimated job price</p>
+                <p class="result__price"><span id="estLow">$0</span> – <span id="estHigh">$0</span></p>
+              </div>
+              <ul class="result__metrics">
+                <li><b data-m="a">–</b><small>typical time on site</small></li>
+                <li><b data-m="b">–</b><small>after-hours fee</small></li>
+                <li><b data-m="c">–</b><small>access</small></li>
+                <li><b data-m="d">–</b><small>home size</small></li>
+              </ul>
+              <div class="bars" id="estBars" aria-label="Where the money goes"></div>
+              <p class="result__note">A rough range for a concept site, based on typical Atlanta prices. The plumber confirms a flat price on site before starting.</p>
+              <a class="btn btn--primary" href="#quote">Lock in a real quote <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="check" aria-labelledby="checkTitle">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Emergency triage</span>
+            <h2 id="checkTitle">Is it an emergency? <em>Know what to do first.</em></h2>
+            <p>Tick what's happening. You'll get an urgency level, the likely fix and steps to limit the damage right now.</p>
+          </header>
+          <div class="check">
+            <div class="check__media reveal"><img src="/img/plumb/check-800.webp" srcset="/img/plumb/check-480.webp 480w, /img/plumb/check-800.webp 800w, /img/plumb/check-1200.webp 1200w" sizes="(min-width: 1000px) 40vw, 100vw" width="800" height="576" alt="Exposed water pipes, valves and a pump on a wall" loading="lazy" decoding="async" /></div>
+            <div class="panel reveal">
+              <form id="checkForm" novalidate>
+                <fieldset style="border: 0; padding: 0">
+                  <legend class="field__label">What's going on?</legend>
+                  <ul class="symptoms">
+                    <li class="symptom"><input type="checkbox" id="s-burst" value="burst" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-burst">Water spraying or a burst pipe</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-sewage" value="sewage" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-sewage">Sewage backing up into a tub or floor drain</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-nohot" value="nohot" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-nohot">No hot water</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-tank" value="tank" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-tank">Water heater leaking from the bottom</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-slow" value="slow" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-slow">Slow drains in more than one fixture</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-billjump" value="billjump" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-billjump">Water bill jumped with no reason</label></span></li>
+                    <li class="symptom"><input type="checkbox" id="s-drip" value="drip" /><span><span class="box"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg></span><label for="s-drip">Dripping tap or running toilet</label></span></li>
+                  </ul>
+                </fieldset>
+                <button class="btn btn--primary" type="submit" aria-disabled="true">See what it means <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                <p class="check-empty" id="checkEmpty" hidden>Tick at least one thing you have noticed.</p>
+              </form>
+              <div class="verdict" id="verdict" tabindex="-1" hidden>
+                <div class="verdict__top">
+                  <div class="gauge" aria-hidden="true"><svg viewBox="0 0 76 76"><circle class="g-bg" cx="38" cy="38" r="32" /><circle class="g-fg" cx="38" cy="38" r="32" /></svg><b>1/4</b></div>
+                  <div>
+                    <p class="verdict__lvl">–</p>
+                    <p class="verdict__svc"></p>
+                  </div>
+                </div>
+                <div>
+                  <p class="field__label">What to do right now</p>
+                  <ol></ol>
+                </div>
+                <div class="verdict__actions">
+                  <button class="btn btn--primary btn--sm" type="button" data-book>Book this visit <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+                </div>
+                <p class="hint">This checker gives general guidance only. If you smell gas, see sparks or water near electrics, leave the area and call 911.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="options" aria-labelledby="optTitle" style="padding-top: 0">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">Water heaters</span>
+            <h2 id="optTitle">Tank or tankless? <em>Here's the honest difference.</em></h2>
+            <p>We install both and will tell you which fits your home and budget.</p>
+          </header>
+          <ul class="options">
+            <li class="opt reveal">
+              <div class="opt__img"><img src="/img/plumb/card1-800.webp" srcset="/img/plumb/card1-480.webp 480w, /img/plumb/card1-800.webp 800w, /img/plumb/card1-1200.webp 1200w" sizes="(min-width: 700px) 33vw, 100vw" width="800" height="576" alt="Plumber connecting pipes on top of a white water heater tank" loading="lazy" decoding="async" /></div>
+              <div class="opt__body">
+                <span class="opt__tag">Lowest price</span>
+                <h3>Tank water heater</h3>
+                <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Lowest upfront cost</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Same-day replacement</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>40–75 gallon sizes</span></li></ul>
+                <div class="opt__foot">
+                  <span class="opt__price">Typical <b>$1,700–2,600</b></span>
+                  <button class="btn btn--sm add-btn" type="button" data-add="o-tank" data-name="Tank water heater" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+                </div>
+              </div>
+            </li>
+            <li class="opt reveal">
+              <div class="opt__img"><img src="/img/plumb/card2-800.webp" srcset="/img/plumb/card2-480.webp 480w, /img/plumb/card2-800.webp 800w, /img/plumb/card2-1200.webp 1200w" sizes="(min-width: 700px) 33vw, 100vw" width="800" height="576" alt="Plumber's hands working on pipes under a sink" loading="lazy" decoding="async" /></div>
+              <div class="opt__body">
+                <span class="opt__tag">Endless hot water</span>
+                <h3>Tankless water heater</h3>
+                <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Hot water that never runs out</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Lasts up to 20 years</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Saves space and energy</span></li></ul>
+                <div class="opt__foot">
+                  <span class="opt__price">Typical <b>$3,800–5,200</b></span>
+                  <button class="btn btn--sm add-btn" type="button" data-add="o-tankless" data-name="Tankless water heater" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+                </div>
+              </div>
+            </li>
+            <li class="opt reveal">
+              <div class="opt__img"><img src="/img/plumb/card3-800.webp" srcset="/img/plumb/card3-480.webp 480w, /img/plumb/card3-800.webp 800w, /img/plumb/card3-1200.webp 1200w" sizes="(min-width: 700px) 33vw, 100vw" width="800" height="576" alt="Modern black kitchen faucet over a steel sink" loading="lazy" decoding="async" /></div>
+              <div class="opt__body">
+                <span class="opt__tag">Quick upgrades</span>
+                <h3>Fixtures &amp; faucets</h3>
+                <ul><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Faucets, toilets and disposals</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Installed in an hour or two</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Bring your own or choose ours</span></li></ul>
+                <div class="opt__foot">
+                  <span class="opt__price">Typical <b>$180–600</b></span>
+                  <button class="btn btn--sm add-btn" type="button" data-add="o-fixture" data-name="Fixtures &amp; faucets" aria-pressed="false"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg><span class="add-btn__t">Add to quote</span></button>
+                </div>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section class="section dark" id="work" aria-labelledby="workTitle">
+        <div class="wrap">
+          <div class="work__head section-head reveal" style="max-width: none">
+            <div style="max-width: 640px">
+              <span class="eyebrow">Sample projects</span>
+              <h2 id="workTitle">Jobs done right, <em>and cleaned up after.</em></h2>
+              <p>Tap a project to see what we found and how we fixed it.</p>
+            </div>
+            <div class="work__nav">
+              <button class="icon-btn" id="workPrev" type="button" aria-label="Previous projects" aria-controls="track"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg></button>
+              <button class="icon-btn" id="workNext" type="button" aria-label="Next projects" aria-controls="track"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+            </div>
+          </div>
+          <ul class="track" id="track" tabindex="0" aria-label="Sample projects, scroll sideways">
+            <li><button class="proj" type="button" data-i="0" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/plumb/proj1-800.webp" srcset="/img/plumb/proj1-480.webp 480w, /img/plumb/proj1-800.webp 800w, /img/plumb/proj1-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Plumber's hands working on the drain under a sink" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Decatur · Leak repair</small><strong>Hidden leak under a vanity</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="1" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/plumb/proj2-800.webp" srcset="/img/plumb/proj2-480.webp 480w, /img/plumb/proj2-800.webp 800w, /img/plumb/proj2-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Plumber connecting the pipes of a water heater" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Marietta · Water heater</small><strong>Same-day tank replacement</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="2" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/plumb/proj3-800.webp" srcset="/img/plumb/proj3-480.webp 480w, /img/plumb/proj3-800.webp 800w, /img/plumb/proj3-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Plumber using a torch on a copper pipe fitting" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Sandy Springs · Repipe</small><strong>Polybutylene repipe</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="3" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/plumb/proj4-800.webp" srcset="/img/plumb/proj4-480.webp 480w, /img/plumb/proj4-800.webp 800w, /img/plumb/proj4-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Plumber with a toolbox working in a modern bathroom" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Midtown · Bathroom</small><strong>Toilet and shower valve swap</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="4" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/plumb/proj5-800.webp" srcset="/img/plumb/proj5-480.webp 480w, /img/plumb/proj5-800.webp 800w, /img/plumb/proj5-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Plumber in a cap and mask giving a thumbs up next to a kitchen sink" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Smyrna · Drain</small><strong>Recurring kitchen clog, solved</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+            <li><button class="proj" type="button" data-i="5" aria-haspopup="dialog">
+              <span class="proj__img"><img src="/img/plumb/proj6-800.webp" srcset="/img/plumb/proj6-480.webp 480w, /img/plumb/proj6-800.webp 800w, /img/plumb/proj6-1200.webp 1200w" sizes="(min-width: 700px) 380px, 82vw" width="800" height="576" alt="Modern black kitchen faucet over a stainless sink" loading="lazy" decoding="async" /></span>
+              <span class="proj__body"><small>Buckhead · Fixtures</small><strong>Kitchen faucet and disposal</strong><span class="proj__open">See the details <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></span></span>
+            </button></li>
+          </ul>
+          <p class="work__note">Sample projects for this concept site. Photos are stock images from Unsplash.</p>
+        </div>
+      </section>
+
+      <section class="section" id="process" aria-labelledby="procTitle">
+        <div class="wrap process-grid">
+          <header class="section-head reveal">
+            <span class="eyebrow">How it works</span>
+            <h2 id="procTitle">From call to fixed, <em>in five steps.</em></h2>
+            <p>Clear prices, a clean home and a fix that lasts.</p>
+          </header>
+          <ol class="steps">
+            <span class="steps__line" aria-hidden="true"></span>
+            <li class="reveal"><h3>Call or book online</h3><p>Emergencies get a plumber dispatched right away, day or night.</p></li>
+            <li class="reveal"><h3>Quick phone triage</h3><p>We tell you how to stop the water or limit damage while we drive over.</p></li>
+            <li class="reveal"><h3>Price before work</h3><p>The plumber finds the cause and gives you a flat price to approve.</p></li>
+            <li class="reveal"><h3>The fix</h3><p>Most jobs are finished in one visit with parts from the van.</p></li>
+            <li class="reveal"><h3>Clean up and warranty</h3><p>We clean the area, test everything and leave a written warranty.</p></li>
+          </ol>
+        </div>
+      </section>
+
+      <section class="section" aria-labelledby="crewTitle" style="padding-top: 0">
+        <div class="wrap">
+          <div class="crew reveal">
+            <div class="crew__img"><img src="/img/plumb/crew-800.webp" srcset="/img/plumb/crew-480.webp 480w, /img/plumb/crew-800.webp 800w, /img/plumb/crew-1200.webp 1200w" sizes="(min-width: 700px) 50vw, 100vw" width="800" height="576" alt="Plumber in an orange safety vest and white helmet holding a wrench" loading="lazy" decoding="async" /></div>
+            <div class="crew__body">
+              <span class="eyebrow">Our promise</span>
+              <h2 id="crewTitle">Licensed plumbers, <em>not middlemen.</em></h2>
+              <p>When you call, you get a plumber who works for us, with a stocked van and the right parts.</p>
+              <ul class="crew__list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Licensed, background-checked plumbers</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Shoe covers and floor protection</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Flat price approved before work</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 4 6v6c0 4.5 3.4 8.3 8 9 4.6-.7 8-4.5 8-9V6l-8-3zM9 12l2 2 4-4"/></svg><span>Written warranty on parts and labour</span></li></ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section" id="faq" aria-labelledby="faqTitle" style="padding-top: 0">
+        <div class="wrap">
+          <header class="section-head reveal">
+            <span class="eyebrow">FAQ</span>
+            <h2 id="faqTitle">Plumbing questions, <em>answered.</em></h2>
+          </header>
+          <div class="faq">
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-0" id="fq-0">Where is my main water shut-off? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-0" role="region" aria-labelledby="fq-0" aria-hidden="true"><div><p>Usually where the water line enters the house: in a basement, crawl space, garage or near the water heater. Some homes also have one at the street meter. We can show you on any visit.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-1" id="fq-1">Do you charge more at night? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-1" role="region" aria-labelledby="fq-1" aria-hidden="true"><div><p>Yes, there's an after-hours fee for nights, weekends and holidays. You'll see it in the price before any work starts, and our estimator shows the difference.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-2" id="fq-2">How long does a water heater replacement take? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-2" role="region" aria-labelledby="fq-2" aria-hidden="true"><div><p>A tank swap usually takes three to five hours. Switching to tankless takes most of a day because of new venting and gas or electrical work.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-3" id="fq-3">Should I use chemical drain cleaner? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-3" role="region" aria-labelledby="fq-3" aria-hidden="true"><div><p>We'd avoid it. It can damage older pipes and rarely clears the real blockage. A plumber can clear the line safely.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-4" id="fq-4">Do you work with home warranties or insurance? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-4" role="region" aria-labelledby="fq-4" aria-hidden="true"><div><p>We give you a detailed invoice and photos you can send to your insurer or warranty company.</p></div></div>
+            </div>
+            <div class="faq__item reveal">
+              <h3><button class="faq__q" type="button" aria-expanded="false" aria-controls="fa-5" id="fq-5">Can you repipe without wrecking my walls? <svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 5v14M5 12h14"/></svg></button></h3>
+              <div class="faq__a" id="fa-5" role="region" aria-labelledby="fq-5" aria-hidden="true"><div><p>We open only small access holes and patch them afterwards, ready for paint.</p></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section dark quote" id="quote" aria-labelledby="quoteTitle">
+        <div class="quote__bg" aria-hidden="true"><img src="/img/plumb/cta-1000.webp" srcset="/img/plumb/cta-640.webp 640w, /img/plumb/cta-1000.webp 1000w, /img/plumb/cta-1600.webp 1600w" sizes="100vw" alt="" loading="lazy" decoding="async" width="1000" height="667" /></div>
+        <div class="wrap quote__grid">
+          <div class="quote__intro reveal">
+            <span class="eyebrow">Free estimate</span>
+            <h2 id="quoteTitle" class="section-head" style="margin: 12px 0 0; font-size: clamp(1.9rem, 4.6vw, 3rem)">Get your free plumbing estimate.</h2>
+            <p>Three short steps. For an emergency, choose &quot;Right now&quot; and we'll call you back first.</p>
+            <ul class="crew__list"><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Price before any work</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>24/7 emergency dispatch</span></li><li><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20 6 9 17l-5-5"/></svg><span>Clean, protected home</span></li></ul>
+          </div>
+          <form class="form reveal" id="quoteForm" data-zips="300,301,302,303,311" novalidate aria-labelledby="quoteTitle">
+            <div class="form__body">
+              <ol class="form__steps">
+                <li aria-current="step">1. The job</li>
+                <li>2. Details</li>
+                <li>3. Contact</li>
+              </ol>
+              <div class="fstep">
+                <h3 tabindex="-1">What do you need?</h3>
+                <div class="ff">
+                  <label for="q-service">Service</label>
+                  <select id="q-service" name="service" data-rule="service" aria-describedby="service-err">
+                    <option value="">Choose a service</option>
+                    <option>Emergency plumbing</option>
+                    <option>Water heaters</option>
+                    <option>Drain cleaning</option>
+                    <option>Leak detection &amp; repair</option>
+                    <option>Sewer line camera</option>
+                    <option>Repiping</option>
+                  </select>
+                  <p class="ff__err" id="service-err"></p>
+                </div>
+                <div class="ff">
+                  <label for="q-zip">ZIP code of the property</label>
+                  <input id="q-zip" name="zip" inputmode="numeric" autocomplete="postal-code" maxlength="5" data-rule="zip" aria-describedby="zip-err" />
+                  <p class="ff__err" id="zip-err"></p>
+                </div>
+              </div>
+              <div class="fstep" hidden>
+                <h3 tabindex="-1">A few details</h3>
+                <div class="ff">
+                  <span class="ff__label">Added to your quote</span>
+                  <ul class="picked" id="fPicked"></ul>
+                  <p class="hint" id="fPickedNone">Nothing yet. Use "Add to quote" on any service or option, or skip this.</p>
+                </div>
+                <div class="ff">
+                  <span class="ff__label">Your estimator range</span>
+                  <p id="fEstimate" style="font-weight: 600">Move the estimator to see a range.</p>
+                </div>
+                <fieldset class="ff" style="border: 0; padding: 0">
+                  <legend class="ff__label">When do you need us?</legend>
+                  <div class="seg" style="margin-top: 8px">
+                    <label><input type="radio" name="timing" value="Right now" data-rule="timing" aria-describedby="timing-err" /><span>Right now</span></label>
+                    <label><input type="radio" name="timing" value="Today" data-rule="timing" aria-describedby="timing-err" /><span>Today</span></label>
+                    <label><input type="radio" name="timing" value="This week" data-rule="timing" aria-describedby="timing-err" /><span>This week</span></label>
+                    <label><input type="radio" name="timing" value="Just planning" data-rule="timing" aria-describedby="timing-err" /><span>Just planning</span></label>
+                  </div>
+                  <p class="ff__err" id="timing-err"></p>
+                </fieldset>
+                <div class="ff">
+                  <label for="q-msg">Anything we should know? <span class="hint">(optional)</span></label>
+                  <textarea id="q-msg" name="message" rows="3"></textarea>
+                </div>
+              </div>
+              <div class="fstep" hidden>
+                <h3 tabindex="-1">How do we reach you?</h3>
+                <div class="ff">
+                  <label for="q-name">Full name</label>
+                  <input id="q-name" name="name" autocomplete="name" data-rule="name" aria-describedby="name-err" />
+                  <p class="ff__err" id="name-err"></p>
+                </div>
+                <div class="ff__row">
+                  <div class="ff">
+                    <label for="q-phone">Phone</label>
+                    <input id="q-phone" name="phone" type="tel" autocomplete="tel" data-rule="phone" aria-describedby="phone-err" />
+                    <p class="ff__err" id="phone-err"></p>
+                  </div>
+                  <div class="ff">
+                    <label for="q-email">Email</label>
+                    <input id="q-email" name="email" type="email" autocomplete="email" data-rule="email" aria-describedby="email-err" />
+                    <p class="ff__err" id="email-err"></p>
+                  </div>
+                </div>
+              </div>
+              <div class="form__nav">
+                <button class="btn" id="fBack" type="button" hidden><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M19 12H5M11 6l-6 6 6 6"/></svg> Back</button>
+                <button class="btn btn--primary" id="fNext" type="button"><span class="fNext__t">Continue</span> <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+              </div>
+              <p class="form__status" id="fStatus" role="status"></p>
+            </div>
+            <div class="done" id="fDone" hidden>
+              <svg class="done__check" viewBox="0 0 84 84" aria-hidden="true"><circle cx="42" cy="42" r="42" /><path d="M26 43l11 11 21-23" /></svg>
+              <h3 tabindex="-1">Thanks, <span data-first></span>. Your request is ready.</h3>
+              <p class="done__honest"><strong>Concept site:</strong> nothing was sent. On a live site this request would go straight to the office, and you would get a call back the same business day.</p>
+              <button class="btn" id="fAgain" type="button">Start a new request</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="wrap">
+        <div class="footer__grid">
+          <div>
+            <a class="brand" href="#top"><span class="brand__mark"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11z"/></svg></span><span>Tidewell Plumbing</span></a>
+            <p style="margin-top: 12px; max-width: 46ch">Emergency plumbing, water heaters and drains across metro Atlanta.</p>
+            <p style="margin-top: 12px">(555) 016-8830 · Office 7am–7pm, emergencies 24/7</p>
+          </div>
+          <div>
+            <h3>On this page</h3>
+            <ul><li><a href="#services">Services</a></li><li><a href="#estimate">Estimate</a></li><li><a href="#check">Emergency check</a></li><li><a href="#work">Our work</a></li><li><a href="#faq">FAQ</a></li><li><a href="#quote">Free estimate</a></li></ul>
+          </div>
+          <div>
+            <h3>More concept sites</h3>
+            <ul>
+              <li><a href="/roofing/">Halden Roofing (Roofing)</a></li>
+              <li><a href="/hvac/">Kestrel Heating &amp; Air (HVAC)</a></li>
+              <li><a href="/">All three sites</a></li>
+            </ul>
+          </div>
+        </div>
+        <div class="footer__legal">
+          <p>Tidewell Plumbing is a concept brand made to show a website design. The company, phone number, prices and projects are examples, and the forms do not send anything.</p>
+          <p>Design and build: <a href="https://zainaliarif.com" rel="noopener">Zain Ali Arif</a>. Photos: <a href="/credits/">Unsplash photographers</a>.</p>
+        </div>
+      </div>
+    </footer>
+
+    <div class="mbar" id="mbar">
+      <a class="btn btn--ghost-dark" href="#check">Emergency check</a>
+      <a class="btn btn--primary" href="#quote">Free estimate <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    </div>
+
+    <dialog class="pdialog" id="projDialog" aria-labelledby="pdTitle" aria-describedby="pdDesc">
+      <button class="pdialog__close" type="button" aria-label="Close project"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
+      <div class="pdialog__img"><img src="" alt="" width="1200" height="864" /></div>
+      <div class="pdialog__body">
+        <span class="eyebrow" id="pdTag"></span>
+        <h3 id="pdTitle"></h3>
+        <p id="pdDesc"></p>
+        <dl></dl>
+        <p class="hint">Status: sample project for a concept site.</p>
+        <div class="pdialog__actions">
+          <button class="btn btn--primary" type="button" data-like>Get a quote like this <svg class="ico arrow" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        </div>
+      </div>
+    </dialog>
+
+    <div class="toasts" id="toasts"></div>
+    <p class="sr-only" id="live" aria-live="polite"></p>
+    <script type="application/json" id="projCfg">[{"title":"Hidden leak under a vanity","tag":"Decatur · Leak repair","desc":"A swollen cabinet floor gave it away. We found a cracked drain fitting, replaced it and dried the cabinet before it could grow mould.","facts":[["Problem","Swollen cabinet"],["Cause","Cracked drain fitting"],["Time on site","1.5 hours"],["Visit","Same day"]],"service":"Leak detection & repair","alt":"Plumber's hands working on the drain under a sink","img":"/img/plumb/proj1-1200.webp","srcset":"/img/plumb/proj1-480.webp 480w, /img/plumb/proj1-800.webp 800w, /img/plumb/proj1-1200.webp 1200w"},{"title":"Same-day tank replacement","tag":"Marietta · Water heater","desc":"A 14-year-old tank started leaking on a Sunday. We installed a new 50-gallon tank with an expansion tank the same afternoon.","facts":[["Old tank","14 years"],["New tank","50 gallon, gas"],["Time on site","4 hours"],["Extra","Expansion tank"]],"service":"Water heaters","alt":"Plumber connecting the pipes of a water heater","img":"/img/plumb/proj2-1200.webp","srcset":"/img/plumb/proj2-480.webp 480w, /img/plumb/proj2-800.webp 800w, /img/plumb/proj2-1200.webp 1200w"},{"title":"Polybutylene repipe","tag":"Sandy Springs · Repipe","desc":"The home still had grey polybutylene pipe, which insurers dislike. We repiped it in PEX and patched every opening.","facts":[["Home","3 bathrooms"],["Pipe","PEX"],["Time","3 days"],["Walls","Patched & ready to paint"]],"service":"Repiping","alt":"Plumber using a torch on a copper pipe fitting","img":"/img/plumb/proj3-1200.webp","srcset":"/img/plumb/proj3-480.webp 480w, /img/plumb/proj3-800.webp 800w, /img/plumb/proj3-1200.webp 1200w"},{"title":"Toilet and shower valve swap","tag":"Midtown · Bathroom","desc":"A condo owner wanted a new toilet and a shower valve that holds temperature. Both were done in one visit.","facts":[["Work","Toilet + shower valve"],["Time on site","Half a day"],["Valve","Pressure balanced"],["Cleanup","Included"]],"service":"Leak detection & repair","alt":"Plumber with a toolbox working in a modern bathroom","img":"/img/plumb/proj4-1200.webp","srcset":"/img/plumb/proj4-480.webp 480w, /img/plumb/proj4-800.webp 800w, /img/plumb/proj4-1200.webp 1200w"},{"title":"Recurring kitchen clog, solved","tag":"Smyrna · Drain","desc":"The kitchen drain clogged every few weeks. A camera showed grease build-up deep in the line, so we hydro-jetted it clean.","facts":[["Problem","Clogs every few weeks"],["Found","Grease build-up"],["Fix","Hydro-jetting"],["Time on site","2 hours"]],"service":"Drain cleaning","alt":"Plumber in a cap and mask giving a thumbs up next to a kitchen sink","img":"/img/plumb/proj5-1200.webp","srcset":"/img/plumb/proj5-480.webp 480w, /img/plumb/proj5-800.webp 800w, /img/plumb/proj5-1200.webp 1200w"},{"title":"Kitchen faucet and disposal","tag":"Buckhead · Fixtures","desc":"A quick kitchen refresh: new pull-down faucet, a quieter disposal and new supply lines.","facts":[["Work","Faucet + disposal"],["Time on site","2 hours"],["Supply lines","Replaced"],["Visit","Scheduled"]],"service":"Leak detection & repair","alt":"Modern black kitchen faucet over a stainless sink","img":"/img/plumb/proj6-1200.webp","srcset":"/img/plumb/proj6-480.webp 480w, /img/plumb/proj6-800.webp 800w, /img/plumb/proj6-1200.webp 1200w"}]</script>
+    <script type="application/json" id="checkCfg">{"symptoms":[{"id":"burst","label":"Water spraying or a burst pipe","urg":3,"svc":"Emergency plumbing","tip":"Turn off the main water shut-off now. It's usually where the line enters the house or by the water heater."},{"id":"sewage","label":"Sewage backing up into a tub or floor drain","urg":3,"svc":"Emergency plumbing","tip":"Stop using all water in the house, including toilets and washing machines, until the line is cleared."},{"id":"nohot","label":"No hot water","urg":2,"svc":"Water heaters","tip":"For gas, check the pilot light. For electric, check the breaker. Don't touch a leaking tank's wiring."},{"id":"tank","label":"Water heater leaking from the bottom","urg":2,"svc":"Water heaters","tip":"Turn off the cold water valve on top of the heater and its power or gas, then put towels down."},{"id":"slow","label":"Slow drains in more than one fixture","urg":1,"svc":"Drain cleaning","tip":"Several slow drains at once points to the main line. Avoid chemical drain cleaners, which can damage pipes."},{"id":"billjump","label":"Water bill jumped with no reason","urg":1,"svc":"Leak detection & repair","tip":"Turn off every tap and check the meter. If it still moves, you likely have a hidden leak."},{"id":"drip","label":"Dripping tap or running toilet","urg":0,"svc":"Leak detection & repair","tip":"Close the shut-off valve under the fixture to stop the waste until we fix it."}]}</script>
+    <script type="module" src="/js/main.js"></script>
+  </body>
+</html>
