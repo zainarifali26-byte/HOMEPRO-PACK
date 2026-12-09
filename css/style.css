@@ -95,6 +95,11 @@
 [hidden] {
   display: none !important;
 }
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
 html {
   -webkit-text-size-adjust: 100%;
   scroll-padding-top: 84px;
@@ -1300,7 +1305,6 @@ input[type="range"]:active::-webkit-slider-thumb {
   gap: 16px;
   overflow-x: auto;
   scroll-snap-type: x mandatory;
-  scroll-behavior: smooth;
   padding: 4px 20px 16px;
   margin: 0 -20px;
   list-style: none;
@@ -1958,9 +1962,6 @@ body:has(.pdialog[open]) {
     animation: none;
   }
   html {
-    scroll-behavior: auto;
-  }
-  .track {
     scroll-behavior: auto;
   }
 }
